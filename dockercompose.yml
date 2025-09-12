@@ -1,0 +1,9 @@
+version: "3.8"
+services:
+  youtube-info:
+    build: .
+    container_name: youtube-info
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./downloads:/app/downloads

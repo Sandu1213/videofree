@@ -1,0 +1,41 @@
+# 标准Python项目.gitignore
+
+# 虚拟环境
+.venv/
+venv/
+
+# Python编译文件和缓存
+__pycache__/
+.pytest_test_cache/
+*.py[cod]
+*$py.class
+
+# 开发环境特定文件
+.env
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志文件
+*.log
+logs/
+
+# 报告文件
+reports/
+allure-results/
+allure-report/
+.allure/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 测试相关忽略（虽然图片中未显示，但建议包含）
+.coverage
+htmlcov/
+.pytest_cache/
+
+# 部署生成文件
+build/
+dist/
