@@ -39,7 +39,7 @@
     <div class="card mb-4">
         <div class="row g-0">
             <div class="col-md-4 text-center p-2">
-                <img src="{{ info.thumbnail }}" alt="缩略图" class="video-thumbnail">
+                <img src="{{ info.thumbnail if info.thumbnail else '/static/default_thumbnail.png' }}" alt="缩略图" class="video-thumbnail">
             </div>
             <div class="col-md-8">
                 <div class="card-body">
@@ -84,6 +84,8 @@
                     </td>
                     <td>
                         <div class="d-flex justify-content-center gap-2">
+                            <a href="/preview?url={{ url }}&format_id={{ f.format_id }}"
+                               class="btn btn-preview btn-sm download-btn" target="_blank">预览</a>
                             <a href="/download?url={{ url }}&format_id={{ f.format_id }}"
                                class="btn btn-success btn-sm download-btn">下载</a>
                             <a href="/download_audio?url={{ url }}"
