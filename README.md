@@ -4,14 +4,14 @@
 ## 📖 项目介绍
 
 这是一个基于 **Flask + yt-dlp** 的小型 Web 应用，
-可以通过输入 YouTube 链接获取对应视频的信息（标题、作者、时长、缩略图、观看次数等），并展示所有可用的下载格式。
+可以通过输入 YouTube等视频链接获取对应视频的信息（标题、作者、时长、缩略图、观看次数等），并展示所有可用的下载格式。
 
 功能包括：
 
 * 查看视频基本信息
 * 列出所有可用视频 / 音频格式（分辨率、文件大小、编码等）
 * 点击“下载”按钮下载指定格式
-* 点击“一键下载音频”按钮，直接提取音频并转为 MP3
+* 点击“下载音频”按钮，直接提取音频并转为 MP3
 * **下载完成后自动清理 `downloads/` 文件夹**，避免文件积压
 
 此项目仅用于学习和研究，不建议公开部署到互联网环境。
@@ -34,8 +34,8 @@
 1. 克隆或下载本项目
 
    ```bash
-   git clone https://github.com/yourname/youtube-info-downloader.git
-   cd youtube-info-downloader
+   git clone https://github.com/Sandu1213/videofree.git
+   cd videofree
    ```
 
 2. 创建虚拟环境（可选）
@@ -118,8 +118,11 @@ docker-compose up --build
 ```
 youtube-info-downloader/
 │── app.py                # Flask 主程序
+│── static/
+│    └── default_thumbnail.png   # 默认视频封面
 │── templates/
-│    └── index.html        # 页面模板
+│    └── index.html        # 主页面模板
+│    └── preview.html      # 预览页面模板
 │── downloads/             # 下载临时文件存放目录
 │── Dockerfile             # Docker 镜像构建文件
 │── docker-compose.yml     # Docker Compose 配置
@@ -144,9 +147,7 @@ youtube-info-downloader/
 * [ ] 支持下载 **播放列表**
 * [ ] 增加用户选择 **下载目录**
 * [ ] 前端界面美化（Bootstrap / Tailwind）
-* [ ] 异步下载任务队列（避免大文件阻塞 Flask）
-* [ ] 部署到 **公网服务器 / 云端**
-
+* [ ] 异步下载任务队列（避免大文件阻塞 Flask
 ---
 
 ## ⚠️ 声明
